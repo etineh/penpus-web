@@ -17,7 +17,7 @@ export default function Privacy() {
         <Link href="/" className="backlink">← Back to home</Link>
         <h1>Privacy Policy</h1>
         <p className="updated">
-          {site.name} — your campus, in your pocket · Effective 3 November 2026
+          {site.name} — your campus, in your pocket · Effective 30 November 2026
         </p>
 
         <p className="lead">
