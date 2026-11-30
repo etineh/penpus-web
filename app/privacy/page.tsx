@@ -37,6 +37,7 @@ export default function Privacy() {
           <li><b>Contacts</b> — if you grant permission, phone numbers from your address book are checked against {site.name} accounts so we can show you which of your contacts are already here. We do not store your address book, and contact names stay on your device.</li>
           <li><b>Location</b> — if you grant permission, your device location is used once to determine your country when setting up your profile. We keep the country, not your coordinates.</li>
           <li><b>How you use the app</b> — which features you open and complete. See “Usage analytics” below.</li>
+          <li><b>How you heard about {site.name}</b> — your answer to a one-time question (for example “a friend” or “TikTok”) and, only if you choose to add one, the {site.name} user who told you about us.</li>
         </ul>
 
         <h2>2. How we use your information</h2>
@@ -47,6 +48,7 @@ export default function Privacy() {
           <li>To send push notifications you can turn off anytime in Settings.</li>
           <li>To prevent abuse and keep communities safe.</li>
           <li>To understand which features are used, so we know what to improve.</li>
+          <li>To learn which channels bring students to {site.name}, so we can reach more of them.</li>
         </ul>
         <p>We do not sell your personal information, and we do not use your content for advertising.</p>
 
@@ -93,6 +95,11 @@ export default function Privacy() {
         <p>
           Usage analytics are deleted automatically after 60 days, whether or not your
           account is still active.
+        </p>
+        <p>
+          Your answer to “How did you hear about {site.name}?” is kept while your account
+          exists and is deleted with it. Only our team sees it; the person you name is not
+          told.
         </p>
 
         <h2>7. Children</h2>
