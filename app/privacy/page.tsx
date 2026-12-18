@@ -17,7 +17,7 @@ export default function Privacy() {
         <Link href="/" className="backlink">← Back to home</Link>
         <h1>Privacy Policy</h1>
         <p className="updated">
-          {site.name} — your campus, in your pocket · Effective 30 November 2026
+          {site.name} — your campus, in your pocket · Effective 18 December 2026
         </p>
 
         <p className="lead">
@@ -35,7 +35,8 @@ export default function Privacy() {
           <li><b>Device information</b> — a push-notification token so we can deliver message alerts and class reminders, and basic diagnostics to keep the app reliable.</li>
           <li><b>Camera, microphone and photo library</b> — used only when you actively take a photo, record a voice note, or attach an image. We never access them in the background.</li>
           <li><b>Contacts</b> — if you grant permission, phone numbers from your address book are checked against {site.name} accounts so we can show you which of your contacts are already here. We do not store your address book, and contact names stay on your device.</li>
-          <li><b>Location</b> — if you grant permission, your device location is used once to determine your country when setting up your profile. We keep the country, not your coordinates.</li>
+          <li><b>Location</b> — used only when you choose to share your location in a chat and grant permission. The app reads your precise location once, your phone’s map service turns it into an address, and nothing is sent to the chat until you tap Send. The coordinates and address are then saved as part of that message, where the people in the chat can see them. We never read your location in the background or track where you go.</li>
+          <li><b>Country</b> — when you set up your profile, we work out your country from your internet (IP) address, using a lookup service (ip-api.com), or from your SIM card. This does not use your device location.</li>
           <li><b>How you use the app</b> — which features you open and complete. See “Usage analytics” below.</li>
           <li><b>How you heard about {site.name}</b> — your answer to a one-time question (for example “a friend” or “TikTok”) and, only if you choose to add one, the {site.name} user who told you about us.</li>
         </ul>
