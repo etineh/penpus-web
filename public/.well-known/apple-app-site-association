@@ -5,6 +5,10 @@
       {
         "appID": "FRV5P4S34U.com.allcampusapp.allcampus",
         "paths": ["/join/*", "/challenge/*", "/u/*", "/league/*", "/watch/*"]
+      },
+      {
+        "appID": "VZ63T6UJL3.com.allcampusapp.allcampus",
+        "paths": ["/join/*", "/challenge/*", "/u/*", "/league/*", "/watch/*"]
       }
     ]
   }
